@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Staatsspitze – Kanzler & Präsidenten</title>
+  <meta name="description" content="Lernhilfe zu Reichskanzlern, Reichspräsidenten, DDR-Spitzen, Bundeskanzlern und Bundespräsidenten.">
+  <meta name="theme-color" content="#111111">
+  <meta name="color-scheme" content="light only">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Staatsspitze">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <!-- Gegen weißen Blitz beim Start: Farben sofort setzen, bevor style.css geladen ist -->
+  <style>html{background:#111}body{background:#F2ECDF;margin:0}</style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-on">
+  <div id="intro" aria-hidden="true">
+    <div class="in-marks"><i style="--d:.25s"></i><i style="--d:.31s"></i><i style="--d:.37s"></i><i style="--d:.43s"></i><i style="--d:.49s"></i><i style="--d:.55s"></i><i style="--d:.61s"></i><i style="--d:.67s"></i><i style="--d:.73s"></i><i style="--d:.79s"></i><i style="--d:.85s"></i><i style="--d:.91s"></i><i style="--d:.97s"></i></div>
+    <div class="in-seal"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 22 7H2z"/><rect x="2" y="8" width="20" height="2"/><rect x="4" y="11" width="3" height="7"/><rect x="8.5" y="11" width="3" height="7"/><rect x="13" y="11" width="3" height="7"/><rect x="17.5" y="11" width="3" height="7"/><rect x="1" y="19" width="22" height="3"/></svg></div>
+    <div class="in-kicker">Staatsspitze · Lernhilfe seit 1919</div>
+    <div class="in-title">
+      <span class="in-w w1">Kanzler</span>
+      <span class="in-w w2">und</span>
+      <span class="in-w w3">Präsidenten</span>
+    </div>
+    <div class="in-counter">
+      <div class="in-num"><span class="in-no" id="inNo">RK</span><span id="inNum">1</span></div>
+      <div class="in-name" id="inName">Philipp Scheidemann</div>
+      <div class="in-years" id="inYears">1919</div>
+    </div>
+    <div class="in-stripes"><b style="--d:.05s"></b><b style="--d:.15s"></b><b style="--d:.25s"></b></div>
+    <div class="in-skip">Tippen zum Überspringen</div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="seal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 22 7H2z"/><rect x="2" y="8" width="20" height="2"/><rect x="4" y="11" width="3" height="7"/><rect x="8.5" y="11" width="3" height="7"/><rect x="13" y="11" width="3" height="7"/><rect x="17.5" y="11" width="3" height="7"/><rect x="1" y="19" width="22" height="3"/></svg></div>
+      <div class="titles">
+        <div class="kicker">Staatsspitze · Lernhilfe seit 1919</div>
+        <h1 class="brand">Kanzler <span>und</span> Präsidenten</h1>
+      </div>
+    </div>
+    <div class="stripes" aria-hidden="true"><i></i><i></i></div>
+  </header>
+
+  <main id="view" class="view" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Navigation" id="tabbar"></nav>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-backdrop" data-close></div>
+    <div class="sheet-panel" role="dialog" aria-modal="true">
+      <button class="sheet-close" data-close aria-label="Schließen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="square"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg></button>
+      <div id="sheet-content"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
